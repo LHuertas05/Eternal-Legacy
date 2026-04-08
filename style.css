@@ -1,0 +1,212 @@
+p,
+h2 {
+    width: 90%;
+}
+
+h1 {
+    background-color: #cdb8b8;
+    padding: 12px;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #6b1b1b;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: black;
+    transition: color 2s;
+}
+
+body {
+    background: linear-gradient(to right, #f0f0f0, #cdb8b8);
+    color: brown;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    padding: 0 20px 20px;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #720d23;
+    text-align: center;
+    padding: 10px;
+}
+
+th {
+    border: 1px solid #720019;
+    text-align: center;
+    padding: 10px;
+}
+
+table {
+    border: 1px solid #a50707;
+    border-collapse: collapse;
+}
+
+tr:nth-of-type(odd) {
+    background-color: #cdb8b8;
+}
+
+input,
+textarea {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="submit"] {
+    margin-left: 140px;
+    background-color: #cdb8b8;
+}
+
+.img-woman {
+    background-image: url(image1.jpg);
+    width: 90%;
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+}
+
+.right-column {
+    width: 50%;
+    float: right;
+}
+
+.left-column {
+    width: 50%;
+    float: left;
+}
+
+#special {
+    text-align: center;
+    color: black;
+}
+
+#special table {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+}
+
+#contactForm {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#contactForm form {
+    margin: 0 auto;
+    width: 300px;
+}
+
+#contactForm p {
+    width: 100%;
+}
+
+#contactForm input,
+#contactForm textarea {
+    display: block;
+    margin: 10px auto;
+}
+
+.stacked-image {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 20px;
+}
+
+
+
+.dropdown-page {
+    color: #222;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.page-title {
+    color: #6b1b1b;
+    text-align: center;
+    width: 100%;
+}
+
+.dropdowns {
+    background: #efe8d0;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.dropdown-item {
+    border-bottom: 2px solid #6b1b1b;
+}
+
+.dropdown-trigger {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #222;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 18px 8px;
+    text-align: left;
+}
+
+.dropdown-trigger .icon {
+    color: #6b1b1b;
+    font-size: 1rem;
+}
+
+.dropdown-content {
+    display: none;
+    padding: 0 8px 20px;
+}
+
+.dropdown-item.active .dropdown-content {
+    display: block;
+}
+
+.dropdown-content h3 {
+    color: #6b1b1b;
+    margin-top: 8px;
+}
+
+.dropdown-content p {
+    width: 100%;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .left-column,
+    .right-column {
+        float: none;
+        width: 100%;
+    }
+
+    .img-woman,
+    .stacked-image {
+        width: 100%;
+    }
+
+    input[type="submit"] {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
